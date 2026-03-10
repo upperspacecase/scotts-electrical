@@ -80,29 +80,7 @@ const siteConfig = {
     totalReviews: 0,
     googleMapsUrl:
       "https://search.google.com/local/writereview?placeid=ChIJ-x9-ksNoYogR7YIBvhPwyQM",
-    items: [
-      {
-        author: "Brian Henderson",
-        rating: 5,
-        date: "3 months ago",
-        text: "Scott's Electrical installed a whole-home surge protector and upgraded our panel. Professional, on time, and very knowledgeable. Best electrician in Madison!",
-        avatar: null,
-      },
-      {
-        author: "Rachel Cooper",
-        rating: 5,
-        date: "5 months ago",
-        text: "Had them wire our new addition in Harvest. Everything passed inspection first time. Fair pricing and great communication throughout the project.",
-        avatar: null,
-      },
-      {
-        author: "Michael Torres",
-        rating: 5,
-        date: "a year ago",
-        text: "Quick and professional service for our kitchen lighting remodel. The team was courteous and cleaned up perfectly. Highly recommend.",
-        avatar: null,
-      },
-    ],
+    items: [],
   },
 
   // ============================================================
